@@ -38,10 +38,11 @@ response_odd
 ![image](https://github.com/user-attachments/assets/a6007e01-cb98-4930-9b5e-dba9266767ed)
 
 latency_even
-![image](https://github.com/user-attachments/assets/5158d50b-f97c-4b8f-aee2-c60a4c0f409d)
+![image](https://github.com/user-attachments/assets/9fae79e3-39c9-4120-85e7-d6187c0f3b94)
 
 response_even
-![image](https://github.com/user-attachments/assets/cb07c20c-4dbc-4ccd-bdc0-ad421d400e5b)
+![image](https://github.com/user-attachments/assets/12694b84-73fa-4d61-bdcc-18d3cd3669d6)
+
 
 
 
