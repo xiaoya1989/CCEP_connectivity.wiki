@@ -79,6 +79,40 @@ response_even
 
 
 
+# 2024/08/26
+## cluster
+由于odd和even的聚类结果没什么差别，因此将两类数据合并在一起，其他参数保持不变
+
+latency
+![image](https://github.com/user-attachments/assets/84c7d197-42f3-4c14-833d-b0a93f7c6e31)
+
+response
+![image](https://github.com/user-attachments/assets/b56fd715-a4b2-4aa3-904e-f1d731d96343)
+
+## permutation
+得到每个网络的被试数，将所有被试的各网络频率相加，将每个网络的频率除以每个网络的被试数，算出原始的平均频率。
+
+打乱被试的标签，得出新的频率分布。得到新的各网络的被试数，将所有被试的各网络频率相加， 将每个网络的频率除以每个网络的被试数，算出新的平均频率。
+
+比较原始平均频率和新的平均频率。
+
+原始的电极分布
+![image](https://github.com/user-attachments/assets/2fa48229-8020-43db-a3cf-7d5ecfccc5c6)
+打乱后的电极分布
+![image](https://github.com/user-attachments/assets/9032d53d-cde7-4e7b-8d71-3e876125bd6c)
+可以看到打乱后这个被试的在Somatomotor->Somatomotor出现了电极，后续我在计算Somatomotor->Somatomotor的平均频率时，就不能算上了这个被试了
+
+所以每次shuffle后，不仅各网络的频率变化了，各网络的被试数也变化了
+
+
+
+
+
+
+
+
+
+
 
 
 
