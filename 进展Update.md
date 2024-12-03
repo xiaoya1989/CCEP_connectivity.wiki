@@ -87,6 +87,9 @@ latency
 ![image](https://github.com/user-attachments/assets/84c7d197-42f3-4c14-833d-b0a93f7c6e31)
 
 response
+cluster1 [0.012, 0.080]
+cluster2 [0.082, 0.166]
+cluser3 [0.168,0.248]
 ![image](https://github.com/user-attachments/assets/b56fd715-a4b2-4aa3-904e-f1d731d96343)
 
 ## permutation
