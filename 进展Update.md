@@ -92,7 +92,7 @@ cluster1 [0.012, 0.080]
 
 cluster2 [0.082, 0.166]
 
-cluser3 [0.168,0.248]
+cluster3 [0.168,0.248]
 
 ![image](https://github.com/user-attachments/assets/b56fd715-a4b2-4aa3-904e-f1d731d96343)
 
