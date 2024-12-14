@@ -109,6 +109,85 @@ cluster3 [0.168,0.248]
 ![image](https://github.com/user-attachments/assets/e4fe6090-21e4-43a6-95e6-d77e7f109a85)
 
 
+# 2024/12/14
+
+## 前馈和反馈通路的相位调节
+
+### step1: 信息汇总
+
+> 筛选出刺激电极和响应电极均在Yeo7 Visual区域的被试以及电极对信息，共34个被试。
+
+> 由于刺激电极在受到电刺激时，会有非常大的伪迹，因此将刺激电极替换为刺激位点，从而形成新的stim-resp电极对。这里刺激位点的选择是寻找距离刺激电极最近的一个同字母电极，比如刺激电极时A2-A3，那刺激位点可以选择A4-A5，原则是不包含双极电极中的任何一个。储存刺激电极和刺激位点的对应关系。
+
+### step2：做fft
+
+> 估计刺激位点-10ms的相位和能量。
+
+> 计算响应位点12ms ~ 124ms窗口内的振幅。
+
+> 计算相位和活动强度的循环线性相关系数。
+
+> 进行统计检验，做permutation 100000次，打乱的是每次的相位，与刺激后的响应振幅做相关。
+
+> 合并奇偶。找出奇偶电刺激下均存在的电极对，并算出它们的相关系数的均值。
+
+> 取α = 0.05，画出结果图
+
+被试水平
+
+![image](https://github.com/user-attachments/assets/fd102de5-f879-45de-9e63-0386ad8152ca)
+
+
+
+### step3: 重新找出目标电极对
+
+> 将之前合并奇偶步骤的电极重新分配到wangliang的altas中，只保留定位在TO、VO、LO、hV4、V3A、V3B、V2、V1的电极。
+
+> 将刺激电极和响应电极分层级，定位在V3A、V3B、V2、V1的电极为level 1，定位在hV4的电极为level 2，定位在TO、VO、LO的电极为level 3。刺激电极在低层级，响应电极在高层级定义为前馈通路电极对，共有251对，反之为反馈通路电极对，共有170对。重新计算结果。
+
+> 取α = 0.05，画出结果图
+
+被试水平
+
+![image](https://github.com/user-attachments/assets/7082c37f-20a5-45f9-b64b-135adb58d0fa)
+
+![image](https://github.com/user-attachments/assets/cf4b6ca6-59ff-48ec-a678-9d8aa68b49c0)
+
+电极水平
+
+![image](https://github.com/user-attachments/assets/6cd7c278-dad9-4502-8cc7-6564e0d95bfb)
+
+![image](https://github.com/user-attachments/assets/b8337323-6430-4a68-8b23-8fd44b3fbb88)
+
+
+### step4: 考察响应位点相位对于响应位点振幅的调制作用
+
+> 直接使用step3中得到的前馈通路电极对和反馈通路电极对。重复step2的处理步骤，不过相位选择的是响应位点的
+
+> 估计响应位点-10ms的相位和能量。
+
+> 计算响应位点12ms ~ 124ms窗口内的振幅。
+
+> 计算相位和活动强度的循环线性相关系数。
+
+> 进行统计检验，做permutation 100000次，打乱的是每次的相位，与刺激后的响应振幅做相关。
+
+> 取α = 0.05，画出结果图
+
+电极水平
+
+![image](https://github.com/user-attachments/assets/37b83539-a5e0-440f-89de-968ace501cb1)
+
+![image](https://github.com/user-attachments/assets/e6f1b3f9-89f9-48f1-ad08-120456851eba)
+
+
+
+
+
+
+
+
+
 
 
 
