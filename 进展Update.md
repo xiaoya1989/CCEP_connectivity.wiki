@@ -182,6 +182,58 @@ cluster3 [0.168,0.248]
 
 
 
+# 2024/12/24
+
+**这部分工作使用resting的数据作为统计对比的对象**
+
+## 前馈和反馈通路的相位调节
+
+### step1: 分别获取前馈通路和反馈通路实际的rho_stimP_respA(刺激位点的刺激前相位和响应位点的刺激后振幅的相关)和rho_respP_respA(响应位点的刺激前相位和响应位点的刺激后振幅的相关)
+
+
+### step2：预处理resting的数据
+
+>首先做epoch，数据长度设置为3.002s,保证和ccep数据epoch的时间点一样，均为1501个
+
+>获取前20个trial，保证跟ccep的trial数一致
+
+>和ccep数据处理一样，进行基线校正和滤波
+
+### step3: permutation
+
+1. 获取rho_stimP_respA_shuffled
+
+>获取前馈通路电极对和反馈通路电极对
+
+>使用step2得到的数据，估计刺激电极的刺激前相位，窗口为[-0.31 -0.01]，同ccep数据一致。计算响应电极12ms ~ 124ms窗口内的振幅。
+
+> 进行统计检验，做permutation 100000次，打乱的是每次的相位，与刺激后的响应振幅做相关。
+
+> 取α = 0.05，结合step1中的rho_stimP_respA，画出结果图
+
+电极水平
+
+![image](https://github.com/user-attachments/assets/745bf63b-1a4b-4a1e-913c-8232750a1ab0)
+
+![image](https://github.com/user-attachments/assets/305bd304-73e3-4d60-a8c9-26a356f2636e)
+
+
+2. 获取rho_respP_respA_shuffled
+
+>获取前馈通路电极对和反馈通路电极对
+
+>使用step2得到的数据，估计响应电极的刺激前相位，窗口为[-0.31 -0.01]，同ccep数据一致。计算响应电极12ms ~ 124ms窗口内的振幅。
+
+> 进行统计检验，做permutation 100000次，打乱的是每次的相位，与刺激后的响应振幅做相关。
+
+> 取α = 0.05，结合step1中的rho_respP_respA，画出结果图
+
+电极水平
+
+![image](https://github.com/user-attachments/assets/487a83a9-300e-48dd-8571-e6da4848338e)
+
+![image](https://github.com/user-attachments/assets/dc7a7f24-6635-42d2-8c84-2d051e12fd33)
+
 
 
 
