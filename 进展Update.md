@@ -245,8 +245,7 @@ cluster3 [0.168,0.248]
 
 **图例**
 
-![图例](https://github.com/user-attachments/assets/fa3da8a2-9841-48ff-a56d-3f61fd480076)
-
+![image](https://github.com/user-attachments/assets/ca060fbf-3062-4503-8736-e95609a04d23)
 
 **g_dengqibin_161212**
 
