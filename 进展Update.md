@@ -251,63 +251,63 @@ cluster3 [0.168,0.248]
 
 **FB电极对**
 
-![g_dengqibin_161212](https://github.com/user-attachments/assets/a4edbb04-c03a-43aa-83b5-6b8375130d06)
+![g_dengqibin_161212_combine](https://github.com/user-attachments/assets/84a46818-37f0-48b8-98e4-e3c5071f4bdf)
 
-![g_fangchao_150826](https://github.com/user-attachments/assets/aa2e3cfc-8f52-46f2-9267-feda6bc7fe44)
+![g_fangchao_150826_combine](https://github.com/user-attachments/assets/1dbd4700-34f4-4799-8f4d-bae063dce002)
 
-![g_fengjinsen_161215](https://github.com/user-attachments/assets/079569c9-0bfb-4791-8420-90a2b9cf406d)
+![g_fengjinsen_161215_combine](https://github.com/user-attachments/assets/a1d4730d-b284-4866-a9c0-172a62324c43)
 
-![g_guojin_160914](https://github.com/user-attachments/assets/08f0f234-0eca-43a9-bf41-251bfa1c0456)
+![g_guojin_160914_combine](https://github.com/user-attachments/assets/2ddab3fe-b309-49e8-9e26-cafe818fae6f)
 
-![g_liangzhihui_150602](https://github.com/user-attachments/assets/a4bb2461-127a-4a47-acee-9bbbb3e0ade9)
+![g_liangzhihui_150602_combine](https://github.com/user-attachments/assets/98c8ea11-0122-4b92-84c7-748b9da1f1ac)
 
-![g_lisimeng_160615](https://github.com/user-attachments/assets/0ab37db6-d0d8-432e-bd79-fefb4bd5badc)
+![g_lisimeng_160615_combine](https://github.com/user-attachments/assets/0f07ce4b-6969-41a4-8278-4fd8e417c335)
 
-![g_tanghaoqing_150708](https://github.com/user-attachments/assets/dda1e2c1-5e45-4ea0-b792-6a35a77f5f4f)
+![g_tanghaoqing_150708_combine](https://github.com/user-attachments/assets/7ee93ec8-b0ef-41b4-a517-16ab9419c400)
 
-![g_zengzhenlun_151113](https://github.com/user-attachments/assets/cef364c7-44ec-4f5c-8c42-44e771751602)
+![g_zengzhenlun_151113_combine](https://github.com/user-attachments/assets/f09c6d41-31cb-4802-b8fd-90f2d1eee154)
 
-![g_zhangcong_151127](https://github.com/user-attachments/assets/78c79ef9-e74d-4942-ac79-0f82b53afdf8)
+![g_zhangcong_151127_combine](https://github.com/user-attachments/assets/23728d40-6118-4f7d-93ba-a54c2dbd5162)
 
-![g_zouguomei_151209](https://github.com/user-attachments/assets/f0e36e31-9f6d-440a-be5a-6b619c74c4c5)
+![g_zouguomei_151209_combine](https://github.com/user-attachments/assets/5d060805-f035-430e-a106-58ebcd553547)
 
-![s_heshaohang_190717](https://github.com/user-attachments/assets/05b272e6-fcd5-4de5-a2d1-c14d43a9b48d)
+![s_heshaohang_190717_combine](https://github.com/user-attachments/assets/036dbca2-96a8-45a5-9dda-739382292efa)
 
-![s_hesitong_190923](https://github.com/user-attachments/assets/d8c4727e-38fa-4a6e-bdf7-5b879c53e1a4)
+![s_hesitong_190923_combine](https://github.com/user-attachments/assets/c1fbe2c6-725b-4c79-947b-9efda2aab9dc)
 
-![s_yuchaohao_180303](https://github.com/user-attachments/assets/16d773e2-359a-4cd7-9edf-03831c454f9c)
+![s_yuchaohao_180303_combine](https://github.com/user-attachments/assets/9a3cc393-2141-4f63-8cbb-f8afcc70b7ea)
 
-![s_zhuyinhong_190509](https://github.com/user-attachments/assets/fc1e1f59-1014-44a0-add3-8400a42955f7)
+![s_zhuyinhong_190509_combine](https://github.com/user-attachments/assets/3fd47034-3655-4ce4-a1e0-0fd2e952bdb9)
 
 
 ***
 
 **FF电极对**
 
-![g_dengqibin_161212](https://github.com/user-attachments/assets/b4ff069b-f5cb-4b68-a11b-6908d86008d1)
+![g_dengqibin_161212_combine](https://github.com/user-attachments/assets/9ca13d17-813e-4546-8fdc-96226cbc2020)
 
-![g_fangchao_150826](https://github.com/user-attachments/assets/1885c4a5-8e09-4ee4-8de4-bc264d82ecce)
+![g_fangchao_150826_combine](https://github.com/user-attachments/assets/563eab4b-7369-4c6f-aee8-78d6e231b39d)
 
-![g_fangsuixian_150525](https://github.com/user-attachments/assets/27c85ef3-c97e-49b7-b6e9-ba65e31aaccf)
+![g_fangsuixian_150525_combine](https://github.com/user-attachments/assets/135b5bf0-0b02-4fb0-9984-74008805e4ca)
 
-![g_fengjinsen_161215](https://github.com/user-attachments/assets/3cf91430-c9de-4ab0-80db-fbe0ba2bcb5f)
+![g_fengjinsen_161215_combine](https://github.com/user-attachments/assets/fbc57205-acc9-4d69-a8b0-1957092d429d)
 
-![g_lisimeng_160615](https://github.com/user-attachments/assets/2f156764-64ed-41e3-b15c-5881f1cc3157)
+![g_lisimeng_160615_combine](https://github.com/user-attachments/assets/aa314d23-6c0d-4cbb-950b-95b65c417a5a)
 
-![g_tanghaoqing_150708](https://github.com/user-attachments/assets/8c9fb454-c30b-43ae-bb9a-13742de72f37)
+![g_tanghaoqing_150708_combine](https://github.com/user-attachments/assets/b2447cae-e5d5-43a9-95af-9ce16c677d2e)
 
-![g_zengzhenlun_151113](https://github.com/user-attachments/assets/3904f547-72d5-40ad-b3d7-cabc2f10aca0)
+![g_zengzhenlun_151113_combine](https://github.com/user-attachments/assets/47c0f3c8-1acb-4967-9cc9-3f69485a3b53)
 
-![g_zhangcong_151127](https://github.com/user-attachments/assets/c645b7b6-0dd8-461d-9e70-b7e65a615585)
+![g_zhangcong_151127_combine](https://github.com/user-attachments/assets/190d40d5-4fef-442a-ae28-9bfa3d3250c8)
 
-![g_zouguomei_151209](https://github.com/user-attachments/assets/2ec6870b-6451-4e1f-a1f4-73e19f524262)
+![g_zouguomei_151209_combine](https://github.com/user-attachments/assets/8fedfe45-163d-4c1e-9693-7bc7b8a7489f)
 
-![s_heshaohang_190717](https://github.com/user-attachments/assets/98f28717-b791-4e17-9db6-ef8baccef6c0)
+![s_heshaohang_190717_combine](https://github.com/user-attachments/assets/f443c3d6-67be-4d64-bd38-8c04bcd1c266)
 
-![s_hesitong_190923](https://github.com/user-attachments/assets/3b35402c-fdc0-4471-9492-4bc7d0527056)
+![s_hesitong_190923_combine](https://github.com/user-attachments/assets/10c8c1c8-27e1-470f-acc4-d67c272bea8a)
 
-![s_yuchaohao_180303](https://github.com/user-attachments/assets/a7d1fa02-7f59-4a6a-90d5-bc87086042b7)
+![s_yuchaohao_180303_combine](https://github.com/user-attachments/assets/7e377fe3-69ff-4ade-a8dd-8207cf00be65)
 
-![s_zhuganqin_180329](https://github.com/user-attachments/assets/82259e78-90fb-4d0b-8e12-4a592df6741d)
+![s_zhuganqin_180329_combine](https://github.com/user-attachments/assets/ba800db3-e16d-4f7f-aff5-2b79eb66300b)
 
-![s_zhuyinhong_190509](https://github.com/user-attachments/assets/f31917de-1712-42a1-a753-bc7cda078ee8)
+![s_zhuyinhong_190509_combine](https://github.com/user-attachments/assets/96462cb5-81fe-4f98-80cd-cf858e3ebf72)
