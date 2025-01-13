@@ -237,7 +237,80 @@ cluster3 [0.168,0.248]
 ![image](https://github.com/user-attachments/assets/dc7a7f24-6635-42d2-8c84-2d051e12fd33)
 
 
+# 2025/1/13
 
+## 电极分布
+
+**跑左（右）侧脑的annot文件得到右（左）侧脑的顶点数目和颜色数目无法正确匹配，所以另一半脑子没办法正确画出来，还没找到解决的办法**
+
+**图例**
+
+![图例](https://github.com/user-attachments/assets/fa3da8a2-9841-48ff-a56d-3f61fd480076)
+
+
+**g_dengqibin_161212**
+
+![g_dengqibin_161212](https://github.com/user-attachments/assets/ff008044-489e-474d-a517-cf3d2c864262)
+
+**g_fangchao_150826**
+
+![g_fangchao_150826](https://github.com/user-attachments/assets/7b0916dd-57dd-4cda-914e-411e69d12d81)
+
+**g_fangsuixian_150525**
+
+![g_fangsuixian_150525](https://github.com/user-attachments/assets/820d658e-c3b9-42f0-960a-128eb5b3a3cb)
+
+**g_fengjinsen_161215**
+
+![g_fengjinsen_161215](https://github.com/user-attachments/assets/611e9494-4110-4f4e-ab75-c2ab4a0977b5)
+
+**g_guojin_160914**
+
+![g_guojin_160914](https://github.com/user-attachments/assets/7e9d2af5-6000-4d2b-a14f-ab245da5a370)
+
+**g_liangzhihui_150602**
+
+![g_liangzhihui_150602](https://github.com/user-attachments/assets/7925ea42-5bb3-4ddf-bc0e-8e79a29d4c98)
+
+**g_lisimeng_160615**
+
+![g_lisimeng_160615](https://github.com/user-attachments/assets/fa6292e3-f105-4d6b-ad19-c045656b618a)
+
+**g_tanghaoqing_150708**
+
+![g_tanghaoqing_150708](https://github.com/user-attachments/assets/2e5252c1-5dea-4be8-a05c-2ee03a354291)
+
+**g_zengzhenlun_151113**
+
+![g_zengzhenlun_151113](https://github.com/user-attachments/assets/e3436afe-baae-4b55-9682-092e09fd9686)
+
+**g_zhangcong_151127**
+
+![g_zhangcong_151127](https://github.com/user-attachments/assets/5ea92f53-15c9-4daa-915f-2669db39cc74)
+
+**g_zouguomei_151209**
+
+![g_zouguomei_151209](https://github.com/user-attachments/assets/13eb254c-8056-43b1-b51e-2b5bdf873e74)
+
+**s_heshaohang_190717**
+
+![s_heshaohang_190717](https://github.com/user-attachments/assets/f26d8f9d-1ade-4e40-bb85-52b87476f4db)
+
+**s_hesitong_190923**
+
+![s_hesitong_190923](https://github.com/user-attachments/assets/7607bed9-3943-4106-9d6b-278ab48f2d74)
+
+**s_yuchaohao_180303**
+
+![s_yuchaohao_180303](https://github.com/user-attachments/assets/414c345d-ac17-417d-8a0c-b8772688d72b)
+
+**s_zhuganqin_180329**
+
+![s_zhuganqin_180329](https://github.com/user-attachments/assets/1d7913ab-ed0f-419a-9387-7d7a6948f665)
+
+**s_zhuyinhong_190509**
+
+![s_zhuyinhong_190509](https://github.com/user-attachments/assets/cdcf6351-f0f4-4c13-b1ea-6176b66f426b)
 
 
 
