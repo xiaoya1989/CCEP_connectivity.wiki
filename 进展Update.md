@@ -247,7 +247,7 @@ cluster3 [0.168,0.248]
 
 ***
 
-**FB电极对**
+**FB电极对**  
 
 ![g_dengqibin_161212_combine](https://github.com/user-attachments/assets/84a46818-37f0-48b8-98e4-e3c5071f4bdf)
 
@@ -309,3 +309,90 @@ cluster3 [0.168,0.248]
 ![s_zhuganqin_180329_combine](https://github.com/user-attachments/assets/ba800db3-e16d-4f7f-aff5-2b79eb66300b)
 
 ![s_zhuyinhong_190509_combine](https://github.com/user-attachments/assets/96462cb5-81fe-4f98-80cd-cf858e3ebf72)
+
+***
+
+# 2025/1/14
+
+**图例**
+
+**L1包括V1,V2,V3; L2为hV4; L3包括TO,VO,LO**
+
+![image](https://github.com/user-attachments/assets/d4f4d13f-9f17-4f1b-a529-3605a4708d4a)
+
+
+***
+**FB** ：L1有77个电极，L2有12个电极，L3有49个电极
+
+![image](https://github.com/user-attachments/assets/0c534485-243f-4e8b-8968-fc3d26d03635)
+
+![image](https://github.com/user-attachments/assets/fb26d739-ebc2-405a-9745-63ddf165fc36)
+
+![image](https://github.com/user-attachments/assets/fd8ea7a3-59d7-4511-8338-bd4fde5acd94)
+
+![image](https://github.com/user-attachments/assets/253bb287-9521-4266-8a7a-3c12b7ec7b7f)
+
+![image](https://github.com/user-attachments/assets/a053adbe-bcab-4866-9c7e-48b4ee7f23d8)
+
+![image](https://github.com/user-attachments/assets/6c1af5e2-6024-4e10-957e-5c07feae6344)
+
+![image](https://github.com/user-attachments/assets/3805873b-d85e-4da9-ac7c-5175303d7f94)
+
+![image](https://github.com/user-attachments/assets/41278b78-59b1-478b-93a2-f990d9a0b308)
+
+![image](https://github.com/user-attachments/assets/6bd63f83-f7c7-4f8e-a61a-f791eadfc2b8)
+
+![image](https://github.com/user-attachments/assets/08be854f-9cef-4df9-bd5a-6a9e0334243c)
+
+![image](https://github.com/user-attachments/assets/86f8f12e-7935-4f39-ac6f-71db2d81754b)
+
+![image](https://github.com/user-attachments/assets/a75489fc-57ba-4a70-a9a5-251da21bb1c2)
+
+![image](https://github.com/user-attachments/assets/b98d4c72-60c6-4a64-99da-5a9deb7225d7)
+
+![image](https://github.com/user-attachments/assets/4e3c27bd-46ac-45eb-8428-55ed3f9789a4)
+
+
+***
+**FF** ： L1有92个电极，L2有14个电极，L3有80个电极
+
+![image](https://github.com/user-attachments/assets/81e7b2d2-b24b-4531-ae2f-a1ab2388a3f6)
+
+![image](https://github.com/user-attachments/assets/a17ac654-04b9-4af6-957b-cd03bf83ad31)
+
+![image](https://github.com/user-attachments/assets/2893b038-a23e-4c24-a551-e577ccb2fd6f)
+
+![image](https://github.com/user-attachments/assets/96d1a23e-df69-4d33-8cd3-538df6aebc54)
+
+![image](https://github.com/user-attachments/assets/8a234feb-161f-444f-b486-edb9cdbdeb9b)
+
+![image](https://github.com/user-attachments/assets/1f9528d4-f46b-42c7-af0d-3c3618677b35)
+
+![image](https://github.com/user-attachments/assets/ccc21495-5dcb-4fe1-b8d9-f25357ffc7e3)
+
+![image](https://github.com/user-attachments/assets/bb1df688-10eb-4227-a513-f7a96a70d976)
+
+![image](https://github.com/user-attachments/assets/eaace71e-5256-4f82-823e-51840e4895c5)
+
+![image](https://github.com/user-attachments/assets/8b69a9a3-55ec-4241-9c9a-21460358f165)
+
+![image](https://github.com/user-attachments/assets/08104cf5-1f8f-4ced-8c49-4c520f2d7574)
+
+![image](https://github.com/user-attachments/assets/0146ba60-40b4-4f29-a68f-ccc190bd3014)
+
+![image](https://github.com/user-attachments/assets/d8a1839e-a4c8-4cbc-bcb6-f99701837f70)
+
+![image](https://github.com/user-attachments/assets/39748762-afe2-415d-ab40-c8dde601fa81)
+
+
+
+
+
+
+
+
+
+
+
+
+
