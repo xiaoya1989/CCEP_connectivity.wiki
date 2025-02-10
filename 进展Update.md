@@ -313,6 +313,7 @@ cluster3 [0.168,0.248]
 ***
 
 # 2025/1/14
+## 电极分布
 
 **图例**
 
@@ -383,3 +384,32 @@ cluster3 [0.168,0.248]
 ![s_zhuganqin_180329_level](https://github.com/user-attachments/assets/64505bb1-4994-45ad-a79c-4856f9f2c711)
 
 ![s_zhuyinhong_190509_level](https://github.com/user-attachments/assets/30c9d774-c856-423c-a3b5-09164fb6ff08)
+
+
+# 2025/2/10
+
+## 前馈和反馈通路结果更新
+
+**使用resting的数据来做统计比较**
+
+### step1: 生成resting的epcoh
+
+> 随机生成1000个起始时间点从resting数据中截取与ccep数据相同长度的epoch，做相同的预处理。分别得到1000个stim-resp和resp-resp的数据
+
+> 得到前馈通路和反馈通路实际的stim-resp的rho与resp-resp的rho
+
+> 取α = 0.05,得到随机生成数据的边界值，进行画图
+
+
+**电极水平**
+![FB(0 05)-stim-resp](https://github.com/user-attachments/assets/61612fb9-b4e7-4738-817f-00967177c3d9)
+
+![FF(0 05)-stim-resp](https://github.com/user-attachments/assets/bb4aacb4-2d51-407c-830f-d8e12be514d6)
+
+![FB(0 05)-resp-resp](https://github.com/user-attachments/assets/5fb9ee03-8917-40b8-8cb4-058925f0dec6)
+
+![FF(0 05)-resp-resp](https://github.com/user-attachments/assets/b4ba825f-2df2-423c-b0b6-5ec42a7d2e9b)
+
+
+
+
