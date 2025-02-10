@@ -392,8 +392,6 @@ cluster3 [0.168,0.248]
 
 **使用resting的数据来做统计比较**
 
-### step1: 生成resting的epcoh
-
 > 随机生成1000个起始时间点从resting数据中截取与ccep数据相同长度的epoch，做相同的预处理。分别得到1000个stim-resp和resp-resp的数据
 
 > 得到前馈通路和反馈通路实际的stim-resp的rho与resp-resp的rho
@@ -409,6 +407,8 @@ cluster3 [0.168,0.248]
 ![FB(0 05)-resp-resp](https://github.com/user-attachments/assets/5fb9ee03-8917-40b8-8cb4-058925f0dec6)
 
 ![FF(0 05)-resp-resp](https://github.com/user-attachments/assets/b4ba825f-2df2-423c-b0b6-5ec42a7d2e9b)
+
+这里我没找到原因为什么得到的resp-resp的rho和之前得到的不一致，没找到代码的问题
 
 
 
