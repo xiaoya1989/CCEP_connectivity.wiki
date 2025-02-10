@@ -411,5 +411,15 @@ cluster3 [0.168,0.248]
 这里我没找到原因为什么得到的resp-resp的rho和之前得到的不一致，没找到代码的问题
 
 
+## 背侧和腹侧通路结果
+
+![Dorsal(0 05)-resp-resp](https://github.com/user-attachments/assets/38d90e36-e0f3-4b77-9f1a-c13b1bd43f1e)
+
+![Dorsal(0 05)-stim-resp](https://github.com/user-attachments/assets/f5735d54-1e9b-4d47-bc85-60fc84640a92)
+
+![Ventral(0 05)-resp-resp](https://github.com/user-attachments/assets/ee943269-4a6b-4a0f-b61b-ed62686c2ab8)
+
+![Ventral(0 05)-stim-resp](https://github.com/user-attachments/assets/10f59d0d-fcf3-4f6c-9fb9-1f925da88671)
+
 
 
