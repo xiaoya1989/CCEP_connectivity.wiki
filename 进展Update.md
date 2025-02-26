@@ -421,6 +421,33 @@ cluster3 [0.168,0.248]
 
 ![Dorsal(0 05)-resp-resp](https://github.com/user-attachments/assets/38d90e36-e0f3-4b77-9f1a-c13b1bd43f1e)
 
+# 2025/2/26
+
+## phase-amp结果更新
+
+**使用傅里叶变换的电极水平结果**
+
+![电极水平的相位结果](https://github.com/user-attachments/assets/e3c7b7e1-c53e-4386-b5fb-7612434e10fa)
+
+**使用傅里叶变换的被试水平结果**
+
+![被试水平的相位结果](https://github.com/user-attachments/assets/bc9ffd0a-86b2-4f0a-a8ce-6f5af4e81164)
+
+**使用希尔伯特变换的电极水平结果**
+
+![使用Hilbert得到的结果](https://github.com/user-attachments/assets/f221287f-f859-4dd1-b639-f9a2793faaaa)
+
+
+## power-amp结果更新
+
+**使用傅里叶变换的电极水平结果**
+
+![电极水平的功率结果](https://github.com/user-attachments/assets/cfc5e9c6-c97a-4149-9fe7-bc035bcd39c3)
+
+**使用傅里叶变换的电极水平结果（单极）**
+
+![电极水平的单极功率结果](https://github.com/user-attachments/assets/b42ca6a5-819d-42db-8509-5d993b4956f4)
+
 
 
 
