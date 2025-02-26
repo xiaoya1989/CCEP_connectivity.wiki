@@ -433,6 +433,14 @@ cluster3 [0.168,0.248]
 
 ![被试水平的相位结果](https://github.com/user-attachments/assets/bc9ffd0a-86b2-4f0a-a8ce-6f5af4e81164)
 
+**使用傅里叶变换的各被试结果**
+
+![各被试结果](https://github.com/user-attachments/assets/c9010885-fcb6-486b-8193-719bd39c5106)
+
+
+![各被试结果2](https://github.com/user-attachments/assets/3394f29a-8dd4-42a7-a944-8823cdac8a74)
+
+
 **使用希尔伯特变换的电极水平结果**
 
 ![使用Hilbert得到的结果](https://github.com/user-attachments/assets/f221287f-f859-4dd1-b639-f9a2793faaaa)
