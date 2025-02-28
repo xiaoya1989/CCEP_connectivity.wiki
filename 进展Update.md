@@ -456,6 +456,29 @@ cluster3 [0.168,0.248]
 
 ![电极水平的单极功率结果](https://github.com/user-attachments/assets/b42ca6a5-819d-42db-8509-5d993b4956f4)
 
+# 2025/2/28
+
+## 被试补充
+
+'g_chenhuihua_141017','g_lanchen_190902','g_lishaowen_150407','g_liweidao_141231','g_tanjianjun_150106','s_panyiyun_180913'
+
+## 电极分布
+
+![g_chenhuihua_141017_combine](https://github.com/user-attachments/assets/f6e77c50-301c-4131-b80f-a1727abadc90)
+
+![g_lanchen_190902_combine](https://github.com/user-attachments/assets/47220a7c-a9eb-42d5-ba06-72cb030b4108)
+
+![g_lishaowen_150407_combine](https://github.com/user-attachments/assets/9da38323-e4e0-41f0-88fa-891714418213)
+
+![g_liweidao_141231_combine](https://github.com/user-attachments/assets/53d65d89-5860-4747-a948-eb26066d1924)
+
+![g_tanjianjun_150106_combine](https://github.com/user-attachments/assets/5fb596a5-12fc-4a95-afca-4930d603bbab)
+
+![s_panyiyun_180913_combine](https://github.com/user-attachments/assets/dcb10ba7-c566-4e09-8063-00c8d3c5a85a)
+
+
+
+
 
 
 
