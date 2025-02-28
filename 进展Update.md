@@ -464,18 +464,17 @@ cluster3 [0.168,0.248]
 
 ## 电极分布
 
-![g_chenhuihua_141017_combine](https://github.com/user-attachments/assets/f6e77c50-301c-4131-b80f-a1727abadc90)
+![g_chenhuihua_141017](https://github.com/user-attachments/assets/ce1e9e58-1f21-440c-ac5f-dc76feee5607)
 
-![g_lanchen_190902_combine](https://github.com/user-attachments/assets/47220a7c-a9eb-42d5-ba06-72cb030b4108)
+![g_lanchen_190902](https://github.com/user-attachments/assets/4dddbd4f-112c-4f36-8075-1e676e79096a)
 
-![g_lishaowen_150407_combine](https://github.com/user-attachments/assets/9da38323-e4e0-41f0-88fa-891714418213)
+![g_lishaowen_150407](https://github.com/user-attachments/assets/d0d7781a-d3ca-4f0e-aed1-d9dac0347bd1)
 
-![g_liweidao_141231_combine](https://github.com/user-attachments/assets/53d65d89-5860-4747-a948-eb26066d1924)
+![g_liweidao_141231](https://github.com/user-attachments/assets/0eeadca1-8310-477c-97e1-3df886945d26)
 
-![g_tanjianjun_150106_combine](https://github.com/user-attachments/assets/5fb596a5-12fc-4a95-afca-4930d603bbab)
+![g_tanjianjun_150106](https://github.com/user-attachments/assets/0ce872af-6699-4a70-91f3-83cb7df694cd)
 
-![s_panyiyun_180913_combine](https://github.com/user-attachments/assets/dcb10ba7-c566-4e09-8063-00c8d3c5a85a)
-
+![s_panyiyun_180913](https://github.com/user-attachments/assets/2743af2c-4ff7-488b-ad62-42fdee85ea97)
 
 
 
