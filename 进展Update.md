@@ -489,7 +489,14 @@ cluster3 [0.168,0.248]
 
 **被试水平Phase结果**
 
+ventral FB
+***
+
 ![新增被试ventral](https://github.com/user-attachments/assets/6b23b42e-f43e-461e-a929-aaf149120db9)
+
+
+hierarchy FB
+***
 
 ![新增被试hierarchy](https://github.com/user-attachments/assets/380b48b3-33f9-432a-a22b-dffa081f3658)
 
