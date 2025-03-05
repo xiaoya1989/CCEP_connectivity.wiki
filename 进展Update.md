@@ -480,28 +480,17 @@ cluster3 [0.168,0.248]
 
 **电极水平Phase结果**
 
-![hierarchyFF](https://github.com/user-attachments/assets/3e937cf4-260c-40ba-9cf8-9061d9f2b051)
+![新增被试后的phase结果](https://github.com/user-attachments/assets/cebc6f14-726a-46a5-a6a5-d6192b41ed45)
 
-![hierarchyFB](https://github.com/user-attachments/assets/53c16058-02e9-40c4-9808-a54bf11ddc58)
-
-![ventralFB](https://github.com/user-attachments/assets/db1c902c-e23a-4ade-826f-deff0f18ea58)
-
-![ventralFF](https://github.com/user-attachments/assets/3ee61fb0-1c78-4917-bdb8-48eb9260f57f)
-
-![dorsalFB](https://github.com/user-attachments/assets/eeb3bcae-6f67-4829-8eca-86cebc5e0fe0)
-
-![dorsalFF](https://github.com/user-attachments/assets/98677566-ee86-4c88-9a49-efee8b948b8d)
 
 **电极水平Power结果**
 
-![hierarchyFB](https://github.com/user-attachments/assets/e891d45b-8cd2-46ee-86e4-b1db00394f03)
+![新增被试后的power结果](https://github.com/user-attachments/assets/deb8cefe-bb62-4e5a-b107-f06d0636fc10)
 
-![hierarchyFF](https://github.com/user-attachments/assets/122e2500-f3c1-4f03-aa57-695435a21980)
+**被试水平Phase结果**
 
-![ventralFB](https://github.com/user-attachments/assets/eb69160b-0f38-41e3-9956-22271ffbca98)
+![新增被试ventral](https://github.com/user-attachments/assets/6b23b42e-f43e-461e-a929-aaf149120db9)
 
-![ventralFF](https://github.com/user-attachments/assets/6bd36a30-3f7a-4b3a-bb1c-98cdac690e74)
+![新增被试hierarchy](https://github.com/user-attachments/assets/380b48b3-33f9-432a-a22b-dffa081f3658)
 
-![dorsalFB](https://github.com/user-attachments/assets/c49b2b7e-c79c-4906-b227-b7ee638198a3)
 
-![dorsalFF](https://github.com/user-attachments/assets/5295a6cd-53ac-4675-9416-068b65da7c76)
