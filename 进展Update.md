@@ -474,7 +474,8 @@ cluster3 [0.168,0.248]
 
 ![g_tanjianjun_150106](https://github.com/user-attachments/assets/0ce872af-6699-4a70-91f3-83cb7df694cd)
 
-![s_panyiyun_180913](https://github.com/user-attachments/assets/687f7c4b-f728-4339-ae6f-db99f16c658c)
+![s_panyiyun_180913](https://github.com/user-attachments/assets/ac661bbe-ce7d-4e6b-828a-4e2d3774696f)
+
 
 
 
