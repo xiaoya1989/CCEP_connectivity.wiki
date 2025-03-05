@@ -487,7 +487,7 @@ cluster3 [0.168,0.248]
 
 ![新增被试后的power结果](https://github.com/user-attachments/assets/deb8cefe-bb62-4e5a-b107-f06d0636fc10)
 
-**被试水平Phase结果**
+**新增被试的Phase结果**
 
 ventral FB
 ***
