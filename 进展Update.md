@@ -500,4 +500,27 @@ hierarchy FB
 
 ![新增被试hierarchy](https://github.com/user-attachments/assets/380b48b3-33f9-432a-a22b-dffa081f3658)
 
+# 2025/3/12
 
+## 结果更新-使用ecHT获取phase和power
+
+**phase-amplitude**
+
+**电极水平**
+
+![image](https://github.com/user-attachments/assets/31fc7fa4-07d9-4ce6-ad48-92370b727e9a)
+
+**被试水平**
+
+![image](https://github.com/user-attachments/assets/b19ad7a6-26ea-461a-a4a5-808531cb6c81)
+
+**power-amplitude**
+
+**电极水平**
+
+![image](https://github.com/user-attachments/assets/7363559a-f4fa-4f34-b1c9-c3f624721639)
+
+
+**被试水平**
+
+![image](https://github.com/user-attachments/assets/7ce6be69-7f48-4dd8-8afa-97729cbc972b)
