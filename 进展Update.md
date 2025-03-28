@@ -524,3 +524,42 @@ hierarchy FB
 **被试水平**
 
 ![image](https://github.com/user-attachments/assets/7ce6be69-7f48-4dd8-8afa-97729cbc972b)
+
+
+# 2025/3/28
+
+## 相位分箱后，good phase和bad phase的ccep差异
+
+**分箱结果**
+
+![image](https://github.com/user-attachments/assets/6820684e-b21f-4a45-97a8-595a58940a31)
+
+
+**ccep**
+
+> 这部分结果在做试次平均前，每个trial都减各自的基线，基线窗口为[-0.1,-0.01]s
+
+> ttest做的是单尾检验
+
+
+**被试水平**
+
+![image](https://github.com/user-attachments/assets/e13886e8-7072-49f2-bac8-db04593b655e)
+
+![2dcece4dcd400a321d6e6071466f039](https://github.com/user-attachments/assets/b33dfa0e-099f-4c0c-bd53-fbac9d02778f)
+
+![b713704707de7aaefdde6893f444314](https://github.com/user-attachments/assets/1e2e6d28-91e9-4fe2-8cce-21a37c55f756)
+
+
+**电极水平**
+
+![image](https://github.com/user-attachments/assets/97708bc3-d532-43ed-a7fd-07e8911ee7bc)
+
+![60a0c9e9f4e914b38cc19e0516c2636](https://github.com/user-attachments/assets/9939afc8-b0fa-4d2d-8f53-739316b59216)
+
+![3f927c7dc5ad72fcfc127f9f62266b8](https://github.com/user-attachments/assets/62ff383b-a99c-496b-af58-f26f1f8b8e8a)
+
+
+
+
+
