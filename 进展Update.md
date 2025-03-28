@@ -561,6 +561,7 @@ hierarchy FB
 
 
 > 这个结果是未在试次水平减基线，而是在分箱后，对每个分享内的被试做减基线的操作，基线窗口为[-0.1,-0.01]s
+
 ![image](https://github.com/user-attachments/assets/c4ab0270-6efa-4cc2-b0c4-56fe82fc9bab)
 
 
