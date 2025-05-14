@@ -24,20 +24,14 @@
 找出ventral feedforward、ventral feedback、dorsal feedforward、dorsal feedback的电极对
 
 
-early = {'V1d','V1v','V2d','V2v','V3d','V3v'};
+**early = {'V1d','V1v','V2d','V2v','V3d','V3v'};**
+**hld = {'IPS0','IPS1','IPS2','IPS3','IPS4','IPS5'};**
+**hlv = {'hV4','VO1','VO2','LO1','LO2','TO1','TO2'};**
 
-hld = {'IPS0','IPS1','IPS2','IPS3','IPS4','IPS5'};
-
-hlv = {'hV4','VO1','VO2','LO1','LO2','TO1','TO2'};
-
-
-ventral feedforward: early -> hlv
- 
-ventral feedback: hlv -> early 
-
-dorsal feedforward: early -> hld 
-
-dorsal feedback: hld -> early 
+**ventral feedforward: early -> hlv**
+**ventral feedback: hlv -> early **
+**dorsal feedforward: early -> hld **
+**dorsal feedback: hld -> early **
 
 ![image](https://github.com/user-attachments/assets/85987d35-cb6c-46be-a02c-de6368fbd511)
 
