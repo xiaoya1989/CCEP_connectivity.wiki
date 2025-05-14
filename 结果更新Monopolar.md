@@ -1,1 +1,43 @@
-tets
+# 2025/05/14
+
+## Monopolar重参考电极选择
+
+![image](https://github.com/user-attachments/assets/03e531f8-a8e5-4844-a135-d856686243e8)
+
+## 数据处理
+
+->step1：Re-refer 选择上一步骤得到三个响应电极，将每个电极的epoch数据减去三个响应电极的平均数据
+
+->step2：BaselineCorrect 滤工频+基线校正
+
+->step3：MeanTrial 将Even和Odd的epoch数据平均trial
+
+->step4：DetectN1 找出有N1的电极对，删除其中电极距离少于15mm的电极对和电刺激极性不明的电极对
+
+->step5：Cluster 找出阳性和阴性刺激下都有N1的电极对，做聚类
+
+
+**选择在Visual有电极植入的被试38名，有效电极对一共176484对**
+
+![image](https://github.com/user-attachments/assets/55bbad54-aa9e-477e-a762-9a715cda1f81)
+
+找出ventral feedforward、ventral feedback、dorsal feedforward、dorsal feedback的电极对
+
+
+early = {'V1d','V1v','V2d','V2v','V3d','V3v'};
+
+hld = {'IPS0','IPS1','IPS2','IPS3','IPS4','IPS5'};
+
+hlv = {'hV4','VO1','VO2','LO1','LO2','TO1','TO2'};
+
+
+ventral feedforward: early -> hlv
+ 
+ventral feedback: hlv -> early 
+
+dorsal feedforward: early -> hld 
+
+dorsal feedback: hld -> early 
+
+![image](https://github.com/user-attachments/assets/85987d35-cb6c-46be-a02c-de6368fbd511)
+
