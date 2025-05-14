@@ -6,6 +6,8 @@
 
 ## 数据处理
 
+***
+
 ->step1：Re-refer 选择上一步骤得到三个响应电极，将每个电极的epoch数据减去三个响应电极的平均数据
 
 ->step2：BaselineCorrect 滤工频+基线校正
@@ -21,9 +23,10 @@
 
 ![image](https://github.com/user-attachments/assets/55bbad54-aa9e-477e-a762-9a715cda1f81)
 
+***
+
 **找出ventral feedforward、ventral feedback、dorsal feedforward、dorsal feedback的电极对**
 
-***
 early = {'V1d','V1v','V2d','V2v','V3d','V3v'};
 
 hld = {'IPS0','IPS1','IPS2','IPS3','IPS4','IPS5'};
@@ -39,8 +42,34 @@ dorsal feedforward: early -> hld
 
 dorsal feedback: hld -> early
 
-***
-
-
 ![image](https://github.com/user-attachments/assets/85987d35-cb6c-46be-a02c-de6368fbd511)
+
+
+## 皮层深度划分
+
+![image](https://github.com/user-attachments/assets/93892ab6-462d-4019-9c6f-5d235e11b4df)
+
+
+### Electrode Pair Distribution Under Anodic Stimulation
+
+| Region     | deep2deep | deep2superf | superf2superf | superf2deep | **Sum** |
+|------------|----------:|------------:|--------------:|------------:|--------:|
+| VentralFF  | 197       | 135         | 116           | 170         | **618** |
+| VentralFB  | 143       | 109         | 70            | 39          | **361** |
+| DorsalFF   | 176       | 75          | 106           | 146         | **503** |
+| DorsalFB   | 51        | 12          | 102           | 105         | **270** |
+
+![image](https://github.com/user-attachments/assets/3da3b949-e959-4452-8389-8c4b776153a1)
+
+
+### Electrode Pair Distribution Under Cathodic Stimulation
+
+| Region     | deep2deep | deep2superf | superf2superf | superf2deep | **Sum** |
+|------------|----------:|------------:|--------------:|------------:|--------:|
+| VentralFF  | 220       | 138         | 102           | 170         | **630** |
+| VentralFB  | 147       | 110         | 79            | 55          | **391** |
+| DorsalFF   | 195       | 69          | 105           | 154         | **523** |
+| DorsalFB   | 43        | 6           | 99            | 108         | **256** |
+
+![image](https://github.com/user-attachments/assets/c5a59324-0aa7-4546-8841-6a04b3439735)
 
