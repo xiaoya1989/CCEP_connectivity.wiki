@@ -75,6 +75,8 @@ dorsal feedback: hld -> early
 
 ## Pre-stimulus & post-stimulus
 
+**->这部分修改了post-stimulus的时间窗，原先固定为，现在使用的是每个被试各自Cluster1的窗口（大约是0.012-0.078s）**
+
 ### Ventral FF
 
 **Phase**
