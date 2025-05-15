@@ -73,3 +73,47 @@ dorsal feedback: hld -> early
 
 ![image](https://github.com/user-attachments/assets/c5a59324-0aa7-4546-8841-6a04b3439735)
 
+## Pre-stimulus & post-stimulus
+
+### Ventral FF
+
+**Phase**
+
+![image](https://github.com/user-attachments/assets/a591e577-7dee-4c9b-a118-0486db3a952d)
+
+**Power**
+
+![image](https://github.com/user-attachments/assets/559906ce-c898-4c29-b965-6458f734a105)
+
+### Ventral FB
+
+**Phase**
+
+![image](https://github.com/user-attachments/assets/f9b87e7d-93f0-4372-a6b5-91f6adbce009)
+
+**Power**
+
+![image](https://github.com/user-attachments/assets/691c75f9-660e-49c3-b53f-9fe31dd0e505)
+
+### Dorsal FF
+
+**Phase**
+
+![image](https://github.com/user-attachments/assets/1154684e-5a5e-4d57-bd35-0493ecc137fb)
+
+**Power**
+
+![image](https://github.com/user-attachments/assets/3f9d13f2-be4e-435b-a697-b0c77da924e4)
+
+### Dorsal FB
+
+**Phase**
+
+![image](https://github.com/user-attachments/assets/52ed3787-7ec1-4d39-b0e8-149016aa1aad)
+
+**Power**
+
+![image](https://github.com/user-attachments/assets/0ed4606f-402e-4bc6-918e-03b997105f0f)
+
+
+
