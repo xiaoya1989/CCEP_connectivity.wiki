@@ -118,4 +118,44 @@ dorsal feedback: hld -> early
 ![image](https://github.com/user-attachments/assets/0ed4606f-402e-4bc6-918e-03b997105f0f)
 
 
+# 2025/05/16
+
+**1.修改了post-stimulus的时间窗，固定为10ms ~ 250ms**
+**2.修改了替代位点的选择**
+
+### Phase
+
+**Ventral FF**
+
+![image](https://github.com/user-attachments/assets/3278815c-ea76-4375-a4c4-e8eec078d4b0)
+
+**Ventral FB**
+
+![image](https://github.com/user-attachments/assets/c1d59473-7886-42a6-a685-57221e92488b)
+
+**Dorsal FF**
+
+![image](https://github.com/user-attachments/assets/f5b765c7-5b00-4f39-9c96-e0e137081e66)
+
+**Dorsal FB**
+
+![image](https://github.com/user-attachments/assets/2d873dce-b4bc-4f94-9eb6-8c6840c1a530)
+
+### Power
+
+**Ventral FF**
+
+![image](https://github.com/user-attachments/assets/363c5beb-a307-4e42-a6e3-c00aff1645e1)
+
+**Ventral FB**
+
+![image](https://github.com/user-attachments/assets/d2b8d108-c3b4-4dca-9a4f-0da3fdbd9abf)
+
+**Dorsal FF**
+
+![image](https://github.com/user-attachments/assets/47272ca9-6af0-4a1b-8fd5-84dbe54f4da6)
+
+**Dorsal FB**
+
+![image](https://github.com/user-attachments/assets/69c28ee7-5100-41b1-af98-bd555582ac97)
 
