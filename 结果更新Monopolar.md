@@ -154,11 +154,12 @@ dorsal feedback: hld -> early
 
 **Dorsal FF**
 
-![image](https://github.com/user-attachments/assets/47272ca9-6af0-4a1b-8fd5-84dbe54f4da6)
+![image](https://github.com/user-attachments/assets/69c28ee7-5100-41b1-af98-bd555582ac97)
+
 
 **Dorsal FB**
 
-![image](https://github.com/user-attachments/assets/69c28ee7-5100-41b1-af98-bd555582ac97)
+![image](https://github.com/user-attachments/assets/47272ca9-6af0-4a1b-8fd5-84dbe54f4da6)
 
 
 ### 电极深度的分布
