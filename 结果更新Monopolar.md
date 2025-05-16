@@ -121,6 +121,7 @@ dorsal feedback: hld -> early
 # 2025/05/16
 
 **1.修改了post-stimulus的时间窗，固定为10ms ~ 250ms**
+
 **2.修改了替代位点的选择**
 
 ### Phase
