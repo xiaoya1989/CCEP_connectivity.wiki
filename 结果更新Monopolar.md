@@ -160,3 +160,25 @@ dorsal feedback: hld -> early
 
 ![image](https://github.com/user-attachments/assets/69c28ee7-5100-41b1-af98-bd555582ac97)
 
+
+### 电极深度的分布
+deep -0.3<GMPI<0.5
+superf 0.5<GMPI<1.3 
+
+**Electrode Pair Distribution Under Anodic Stimulation**
+
+| Region     | deep2deep | deep2superf | superf2superf | superf2deep |
+|------------|----------:|------------:|--------------:|------------:|
+| ventralFF  | 23        | 24          | 18            | 21          |
+| ventralFB  | 4         | 3           | 10            | 8           |
+| dorsalFF   | 19        | 10          | 8             | 11          |
+| dorsalFB   | 1         | 2           | 4             | 2           |
+
+**Electrode Pair Distribution Under Cathodic Stimulation**
+
+| Region     | deep2deep | deep2superf | superf2superf | superf2deep |
+|------------|----------:|------------:|--------------:|------------:|
+| ventralFF  | 21        | 24          | 15            | 17          |
+| ventralFB  | 7         | 6           | 13            | 9           |
+| dorsalFF   | 17        | 11          | 8             | 14          |
+| dorsalFB   | 1         | 1           | 3             | 1           |
