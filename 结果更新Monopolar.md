@@ -136,11 +136,12 @@ dorsal feedback: hld -> early
 
 **Dorsal FF**
 
-![image](https://github.com/user-attachments/assets/f5b765c7-5b00-4f39-9c96-e0e137081e66)
+![image](https://github.com/user-attachments/assets/2d873dce-b4bc-4f94-9eb6-8c6840c1a530)
 
 **Dorsal FB**
 
-![image](https://github.com/user-attachments/assets/2d873dce-b4bc-4f94-9eb6-8c6840c1a530)
+![image](https://github.com/user-attachments/assets/f5b765c7-5b00-4f39-9c96-e0e137081e66)
+
 
 ### Power
 
@@ -154,12 +155,12 @@ dorsal feedback: hld -> early
 
 **Dorsal FF**
 
-![image](https://github.com/user-attachments/assets/69c28ee7-5100-41b1-af98-bd555582ac97)
-
+![image](https://github.com/user-attachments/assets/47272ca9-6af0-4a1b-8fd5-84dbe54f4da6)
 
 **Dorsal FB**
 
-![image](https://github.com/user-attachments/assets/47272ca9-6af0-4a1b-8fd5-84dbe54f4da6)
+![image](https://github.com/user-attachments/assets/69c28ee7-5100-41b1-af98-bd555582ac97)
+
 
 
 ### 电极深度的分布
