@@ -328,7 +328,7 @@ superf 0.5<GMPI<1.3
 
 
 
-## 合并数据后结果
+## 合并数据后结果（monopolar）
 
 **Phase**
 
