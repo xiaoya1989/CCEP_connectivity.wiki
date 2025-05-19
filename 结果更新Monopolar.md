@@ -184,3 +184,62 @@ superf 0.5<GMPI<1.3
 | ventralFB  | 7         | 6           | 13            | 9           |
 | dorsalFF   | 17        | 11          | 8             | 14          |
 | dorsalFB   | 1         | 1           | 3             | 1           |
+
+
+# 2025/05/19
+
+**1.修改了post-stimulus的时间窗，固定为12ms ~ 124ms(和bipolar时的一致)**
+
+**2.得到了bipolar的极性结果**
+
+## Monopolar
+
+**Phase**
+
+![ventralFF_phase](https://github.com/user-attachments/assets/2c5502c0-e233-4bc7-ac8b-d3fe392a880e)
+
+![ventralFB_phase](https://github.com/user-attachments/assets/fdf01aac-3dcc-46cc-ad19-c1994f7cebe7)
+
+![dorsalFF_phase](https://github.com/user-attachments/assets/aac36e13-2e91-4cd6-9fcc-3ec2207b5593)
+
+![dorsalFB_phase](https://github.com/user-attachments/assets/1a6f1e69-731a-43f8-a344-93ffeccf2ec7)
+
+**Power**
+
+![ventralFF_power](https://github.com/user-attachments/assets/de9cdabd-32bd-4432-be19-cc80eccd5d24)
+
+![ventralFB_power](https://github.com/user-attachments/assets/4920fb62-6627-42ed-a6a4-1219e6293f08)
+
+![dorsalFF_power](https://github.com/user-attachments/assets/71b9df80-d9bf-4f75-abc0-2c1b7eaa15d9)
+
+![dorsalFB_power](https://github.com/user-attachments/assets/be9f6721-a8cf-4f4e-af72-ed9aa74926b5)
+
+
+## Bipolar
+
+**Phase**
+
+![ventralFF_phase](https://github.com/user-attachments/assets/40c42bf5-ebb1-4640-8936-82ee2077fc95)
+
+![ventralFB_phase](https://github.com/user-attachments/assets/932d31ff-5b97-4df4-ad1b-aec0ecd846d8)
+
+![dorsalFF_phase](https://github.com/user-attachments/assets/1ec15b5b-2301-4c4b-b804-a210d942371c)
+
+![dorsalFB_phase](https://github.com/user-attachments/assets/083060cc-8290-4992-86b0-4051d3a89272)
+
+**Power**
+
+![ventralFF_power](https://github.com/user-attachments/assets/49dbd190-9f6c-4a62-9df8-0c057846480b)
+
+![ventralFB_power](https://github.com/user-attachments/assets/5dc4051f-168e-416f-8869-2db27c0bd58e)
+
+![dorsalFF_power](https://github.com/user-attachments/assets/9bef0709-320f-4331-a2c3-c8d3de742838)
+
+![dorsalFB_power](https://github.com/user-attachments/assets/e9f97ff0-4c90-44f2-b1a7-eb70fae7bf4d)
+
+
+
+
+
+
+
