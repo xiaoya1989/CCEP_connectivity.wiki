@@ -263,7 +263,37 @@ superf 0.5<GMPI<1.3
 
 
 
+***
+
+**1.仅挑选了阴性阳性均存在N1也都在Cluster1中的电极对**
+
+## Monopolar更新
+
+**Phase**
+
+![ventralFF_phase](https://github.com/user-attachments/assets/7e5f391b-57f0-4944-9dd1-c459e95fcd78)
+
+***
+![ventralFB_phase](https://github.com/user-attachments/assets/a48d4586-65cd-41ed-ad48-22ae9cfc8eaa)
+
+***
+![dorsalFF_phase](https://github.com/user-attachments/assets/1a7498df-f741-4b2d-a880-1e92e599642e)
+
+***
+![dorsalFB_phase](https://github.com/user-attachments/assets/05a383a8-bd75-4b32-ac4f-951ee1d91762)
 
 
+**Power**
+
+![ventralFF_power](https://github.com/user-attachments/assets/e6999b53-39df-41f5-8834-72689c9c5d4e)
+
+***
+![ventralFB_power](https://github.com/user-attachments/assets/884f3ba7-c7f5-41e6-b0e0-12f5b603448a)
+
+***
+![dorsalFF_power](https://github.com/user-attachments/assets/7e3f644a-bdf9-4b3e-b005-f41a405e6f34)
+
+***
+![dorsalFB_power](https://github.com/user-attachments/assets/ef4bba03-a2a0-4d66-99f9-80480069069f)
 
 
