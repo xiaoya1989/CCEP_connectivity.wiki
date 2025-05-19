@@ -360,3 +360,54 @@ superf 0.5<GMPI<1.3
 ![power_FB](https://github.com/user-attachments/assets/779b573f-c877-4c5c-a1c3-2f7f4c8048fa)
 
 
+## 频谱范围更新（bipolar）
+
+**Phase**
+
+![ventralFF_phase](https://github.com/user-attachments/assets/a7dd1290-6dc8-4133-8485-ba67aab66631)
+***
+![ventralFB_phase](https://github.com/user-attachments/assets/3263947c-9789-4ea6-9390-543deff051f7)
+***
+![dorsalFF_phase](https://github.com/user-attachments/assets/c0aa0dbb-6dc2-4168-b676-e73a01af09d9)
+***
+![dorsalFB_phase](https://github.com/user-attachments/assets/f8fc1ee7-d4ed-496a-9e05-834c71ab22e3)
+
+**Power**
+![ventralFF_power](https://github.com/user-attachments/assets/025e6b47-1cbe-47de-917d-78c777ea9193)
+***
+![ventralFB_power](https://github.com/user-attachments/assets/c1d1d125-0177-466b-863b-016a0608c0a5)
+***
+![dorsalFF_power](https://github.com/user-attachments/assets/eb91285e-d351-49e4-9fbf-5d55975e28e0)
+***
+![dorsalFB_power](https://github.com/user-attachments/assets/b5a400e1-106e-4069-a985-feb1de0c18ce)
+
+
+## 合并数据后结果（bipolar）
+
+**Phase**
+
+->不分前馈和反馈
+
+![phase](https://github.com/user-attachments/assets/66650128-b028-4fe4-b6df-1437b3c25b74)
+
+->前馈
+
+![phase_FF](https://github.com/user-attachments/assets/606ca339-8ed6-4262-9fe8-1238515b0a22)
+
+->反馈
+
+![phase_FB](https://github.com/user-attachments/assets/7d7062e6-0632-4427-934e-56789dd85403)
+
+**Power**
+
+->不分前馈和反馈
+
+![power](https://github.com/user-attachments/assets/533d4f3f-5a4d-4d05-8220-5d3d0aaae808)
+
+->前馈
+
+![power_FF](https://github.com/user-attachments/assets/6d021a6a-81d8-4df4-b878-b04f2c84f05e)
+
+->反馈
+
+![power_FB](https://github.com/user-attachments/assets/6f58da71-b7f0-4474-a764-fbcde895e47f)
