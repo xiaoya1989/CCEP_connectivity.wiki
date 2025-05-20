@@ -411,3 +411,37 @@ superf 0.5<GMPI<1.3
 ->反馈
 
 ![power_FB](https://github.com/user-attachments/assets/6f58da71-b7f0-4474-a764-fbcde895e47f)
+
+
+# 2025/05/20
+
+## Bipolar ccep结果
+
+**原始数据（不人为将N1转为正值）**
+
+->不分前馈和反馈
+
+![ccep_allpair](https://github.com/user-attachments/assets/40d735d4-5a2d-48bb-abc8-a9c71e09c945)
+
+->前馈和反馈
+
+![FF_FB](https://github.com/user-attachments/assets/8742b1a3-278d-443f-bdf2-c78cad5ec568)
+
+->腹侧和背侧通路
+
+![ccep_original](https://github.com/user-attachments/assets/ff71971b-8d1a-4605-a206-fc973f5d7b4c)
+
+
+**转换后数据（人为将N1转为正值）**
+
+->不分前馈和反馈
+
+![ccep_allpair_turn2pos](https://github.com/user-attachments/assets/a6f832d4-5897-407a-add5-523ae541e416)
+
+->前馈和反馈
+
+![FF_FB_turn2pos](https://github.com/user-attachments/assets/2528e5f0-71e9-429d-b2af-0d49d5e375a4)
+
+->腹侧和背侧通路
+
+![ccep_turn2pos](https://github.com/user-attachments/assets/c377d569-03ad-48d3-ad06-6093ef708f06)
